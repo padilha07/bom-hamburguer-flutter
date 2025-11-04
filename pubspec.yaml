@@ -1,0 +1,39 @@
+name: bom_hamburguer
+description: A Flutter burger ordering app
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.6
+  provider: ^6.1.1
+  shared_preferences: ^2.2.2
+  intl: ^0.18.1
+
+  # --- DEPENDÊNCIAS DO FIREBASE CORRIGIDAS ---
+  firebase_core: ^2.27.0
+  cloud_firestore: ^4.15.8
+  # A linha 'firebase_auth: ^4.16.0' foi REMOVIDA
+  # --- FIM DAS ADIÇÕES ---
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.1
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - images/
+
+  fonts:
+    - family: Inter
+      fonts:
+        - asset: fonts/Inter-VariableFont_opsz,wght.ttf
+        - asset: fonts/Inter-Italic-VariableFont_opsz,wght.ttf
+          style: italic
